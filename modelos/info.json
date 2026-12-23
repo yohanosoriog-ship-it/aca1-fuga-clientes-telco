@@ -1,0 +1,233 @@
+{
+ "variables": [
+  "referidos",
+  "dependientes",
+  "gb_mes",
+  "reembolsos",
+  "cargos_datos_extra",
+  "poblacion_zona",
+  "antiguedad_meses",
+  "cargo_mensual",
+  "edad",
+  "larga_distancia_mes",
+  "n_servicios",
+  "cargo_por_servicio",
+  "cliente_nuevo",
+  "casado",
+  "telefono",
+  "varias_lineas",
+  "factura_digital",
+  "seguridad_online",
+  "respaldo_online",
+  "proteccion_equipos",
+  "soporte_premium",
+  "tv",
+  "peliculas",
+  "musica",
+  "datos_ilimitados",
+  "contrato",
+  "internet",
+  "pago",
+  "oferta",
+  "ciudad"
+ ],
+ "servicios": [
+  "seguridad_online",
+  "respaldo_online",
+  "proteccion_equipos",
+  "soporte_premium",
+  "tv",
+  "peliculas",
+  "musica",
+  "datos_ilimitados"
+ ],
+ "medianas": {
+  "referidos": 0.0,
+  "dependientes": 0.0,
+  "gb_mes": 17.0,
+  "reembolsos": 0.0,
+  "cargos_datos_extra": 0.0,
+  "poblacion_zona": 17269.0,
+  "antiguedad_meses": 29.0,
+  "cargo_mensual": 70.45,
+  "edad": 46.0,
+  "larga_distancia_mes": 23.005000000000003,
+  "n_servicios": 5.0,
+  "cargo_por_servicio": 12.907142857142857,
+  "cliente_nuevo": 0.0,
+  "casado": 0.0,
+  "telefono": 1.0,
+  "varias_lineas": 0.0,
+  "factura_digital": 1.0,
+  "seguridad_online": 0.0,
+  "respaldo_online": 0.0,
+  "proteccion_equipos": 0.0,
+  "soporte_premium": 0.0,
+  "tv": 0.0,
+  "peliculas": 0.0,
+  "musica": 0.0,
+  "datos_ilimitados": 1.0
+ },
+ "categorias": {
+  "contrato": [
+   "Dos años",
+   "Mes a mes",
+   "Un año"
+  ],
+  "internet": [
+   "Cable",
+   "DSL",
+   "Fibra óptica",
+   "Sin internet"
+  ],
+  "pago": [
+   "Cheque electrónico",
+   "Cheque por correo",
+   "Débito bancario automático",
+   "Tarjeta automática"
+  ],
+  "oferta": [
+   "Oferta A",
+   "Oferta B",
+   "Oferta C",
+   "Oferta D",
+   "Oferta E",
+   "Sin oferta"
+  ],
+  "ciudad": [
+   "Los Angeles",
+   "Sacramento",
+   "San Diego",
+   "San Francisco",
+   "San Jose"
+  ]
+ },
+ "metricas": {
+  "Regresión logística": {
+   "ROC-AUC": 0.895753,
+   "PR-AUC": 0.74939,
+   "Precisión": 0.704607,
+   "Recall": 0.695187,
+   "F1": 0.699865,
+   "Exact. balanceada": 0.794937,
+   "Brier": 0.113078,
+   "Umbral": 0.449147
+  },
+  "XGBoost": {
+   "ROC-AUC": 0.91341,
+   "PR-AUC": 0.797456,
+   "Precisión": 0.686603,
+   "Recall": 0.76738,
+   "F1": 0.724747,
+   "Exact. balanceada": 0.820405,
+   "Brier": 0.102648,
+   "Umbral": 0.377074
+  },
+  "Red neuronal MLP": {
+   "ROC-AUC": 0.899432,
+   "PR-AUC": 0.748907,
+   "Precisión": 0.691327,
+   "Recall": 0.724599,
+   "F1": 0.707572,
+   "Exact. balanceada": 0.803845,
+   "Brier": 0.111504,
+   "Umbral": 0.423986
+  },
+  "Regla: mes a mes y ≤ 12 meses": {
+   "ROC-AUC": 0.687478,
+   "PR-AUC": 0.41167,
+   "Precisión": 0.530928,
+   "Recall": 0.550802,
+   "F1": 0.540682,
+   "Exact. balanceada": 0.687478,
+   "Brier": null,
+   "Umbral": null
+  },
+  "Azar (tasa base)": {
+   "ROC-AUC": 0.5,
+   "PR-AUC": 0.265436,
+   "Precisión": null,
+   "Recall": null,
+   "F1": null,
+   "Exact. balanceada": null,
+   "Brier": null,
+   "Umbral": null
+  }
+ },
+ "capacidad": {
+  "Regresión logística": {
+   "5 %": 16.6,
+   "10 %": 30.5,
+   "20 %": 56.4,
+   "30 %": 74.6
+  },
+  "XGBoost": {
+   "5 %": 17.1,
+   "10 %": 33.4,
+   "20 %": 59.6,
+   "30 %": 77.0
+  },
+  "Red neuronal MLP": {
+   "5 %": 16.3,
+   "10 %": 31.0,
+   "20 %": 57.0,
+   "30 %": 75.9
+  }
+ },
+ "importancia": {
+  "contrato": 0.1796,
+  "referidos": 0.1003,
+  "antiguedad_meses": 0.0712,
+  "edad": 0.047,
+  "dependientes": 0.032,
+  "cargo_mensual": 0.0238,
+  "ciudad": 0.0159,
+  "casado": 0.0072,
+  "musica": 0.0067,
+  "internet": 0.005
+ },
+ "contrato": {
+  "Mes a mes": 45.8,
+  "Un año": 10.7,
+  "Dos años": 2.5
+ },
+ "antiguedad": {
+  "1 a 6": 53.3,
+  "7 a 12": 35.3,
+  "13 a 24": 28.7,
+  "25 a 48": 20.4,
+  "49 a 72": 9.5
+ },
+ "internet": {
+  "Fibra óptica": 40.7,
+  "Cable": 25.7,
+  "DSL": 18.6,
+  "Sin internet": 7.4
+ },
+ "referidos": {
+  "0": 32.6,
+  "1": 46.7,
+  "2 a 3": 11.8,
+  "4 o más": 3.6
+ },
+ "motivos": {
+  "Competitor": 45.0,
+  "Attitude": 16.8,
+  "Dissatisfaction": 16.2,
+  "Price": 11.3,
+  "Other": 10.7
+ },
+ "resumen": {
+  "clientes": 7043,
+  "tasa": 0.2653698707936959,
+  "n_prueba": 1409,
+  "tasa_prueba": 0.2654364797728886,
+  "facturacion_perdida": 139130.84999999998,
+  "pct_facturacion": 0.30503351555282127,
+  "arquitectura": [
+   48,
+   16,
+   1
+  ]
+ }
+}
